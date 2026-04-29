@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# production builds
+dist/
+build/
+
+# local environment
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# cache
+.cache/
+.parcel-cache/
+.vite/
+coverage/
